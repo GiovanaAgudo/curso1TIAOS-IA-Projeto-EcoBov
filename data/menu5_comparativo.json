@@ -1,0 +1,24 @@
+{
+  "NOME_FANTASIA": "Cerrado Nativo",
+  "ID_PRODUTOR": 3,
+  "CABECAS_GADO": 194000,
+  "RACAO_ATUAL": {
+    "RACAO_GADO_ID": 2,
+    "NOME_RACAO": "Concentrado Bovino Leite e Engorda",
+    "VALOR_KG": 4.45,
+    "GASTO_ANUAL": 103596000.0,
+    "ch4_ton_ano": 9700.0
+  },
+  "ECOBOV_REF": {
+    "LINHA": "ECOBOV_REF_MINPRICE",
+    "VALOR_KG_ECOBOV": 5.0,
+    "GASTO_ANUAL_ECOBOV": 116400000.0,
+    "CH4_TON_ANO_ECOBOV": 4850.0,
+    "REDUCAO_PCT": 50.0
+  },
+  "DELTAS": {
+    "economia_anual": 0.0,
+    "abatimento_ch4_ton_ano": 4850.0,
+    "reducao_pct": 50.0
+  }
+}

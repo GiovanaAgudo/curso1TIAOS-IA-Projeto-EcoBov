@@ -1,0 +1,48 @@
+{
+  "RACAO": "EcoBov",
+  "INGREDIENTES_ECOBOV": [
+    {
+      "NOME": "3_NOP",
+      "VALOR": "80",
+      "UNID": "mg/kg"
+    },
+    {
+      "NOME": "ALGA_VERMELHA",
+      "VALOR": "5",
+      "UNID": "g/kg"
+    },
+    {
+      "NOME": "QUEBRACHO_MIMOSA",
+      "VALOR": "10",
+      "UNID": "g/kg"
+    },
+    {
+      "NOME": "AMIDO",
+      "VALOR": "300",
+      "UNID": "g/kg"
+    }
+  ],
+  "NUTRIENTES_MEDIA": {
+    "CALCIO_MAX": 1.65,
+    "CALCIO_MIN": 0.72,
+    "COBALTO_MIN": 2.52,
+    "COBRE_MIN": 213.75,
+    "ZINCO_MIN": 141.5,
+    "EXTRATO_ETEREO_MIN": 3.24,
+    "FERRO_MIN": 158.33,
+    "FLUOR_MIN": 12.6,
+    "FOSF_MIN": 0.77,
+    "IODO_MIN": 2.43,
+    "MANGANES_MIN": 92.5,
+    "SELENIO_MIN": 0.76,
+    "FIBRA_MAX": 9.48,
+    "UMIDADE_MAX": 12.83,
+    "MATERIA_MINERAL_MAX": 10.45,
+    "PROT_BRUTA_MIN": 19.33,
+    "VITAMINA_A": 8650.0,
+    "VITAMINA_B12": 58.33,
+    "VITAMINA_D3": 1950.0,
+    "VITAMINA_E": 21.33,
+    "NIACINA_MIN": 100.42
+  }
+}

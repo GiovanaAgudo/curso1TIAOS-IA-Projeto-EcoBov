@@ -1,0 +1,11 @@
+{
+  "NOME_FANTASIA": "Terra Clara Agrícolas",
+  "ID_PRODUTOR": 38,
+  "CABECAS_GADO": 40000,
+  "T_RACAO_ANUAL": 4800.0,
+  "GASTO_ANUAL_RACAO": 22800000.0,
+  "RACAO_GADO_ID": 5,
+  "NOME_RACAO": "Bovinos Engorda",
+  "ch4_kg_ano": 2000000.0,
+  "ch4_ton_ano": 2000.0
+}

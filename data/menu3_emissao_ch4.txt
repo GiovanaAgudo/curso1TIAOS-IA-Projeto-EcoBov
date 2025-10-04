@@ -1,0 +1,13 @@
+
++----------------------------------------------+
+| Terra Clara Agrícolas: 2000.0T/ano de metano |
++----------------------------------------------+
+|  ID_PRODUTOR       :               38        |
+|  NOME_RACAO        :  Bovinos Engorda        |
+|  RACAO_GADO_ID     :                5        |
+|  CABEÇAS DE GADO   :           40.000        |
+|  T_RACAO_ANUAL     :       4.800,00 t        |
+|  GASTO ANUAL RAÇÃO : R$ 22.800.000,00        |
+|  EMISSÃO CH4/ano   :  2.000.000,00 kg        |
+|  EMISSÃO CH4/ano   :       2.000,00 t        |
++----------------------------------------------+

@@ -1,0 +1,31 @@
+
+  Ração ꧖EcoBov 𓄃  Tabela nutricional por Kg  
++-------------------------+--------+--------+
+| INGREDIENTE / NUTRIENTE |  VALOR | UNID.  |
++-------------------------+--------+--------+
+| 3_NOP                   |     80 | mg/kg  |
+| ALGA_VERMELHA           |      5 | g/kg   |
+| QUEBRACHO_MIMOSA        |     10 | g/kg   |
+| AMIDO                   |    300 | g/kg   |
+| CALCIO_MAX              |   1.65 | g/kg   |
+| CALCIO_MIN              |   0.72 | g/kg   |
+| COBALTO_MIN             |   2.52 | mg/kg  |
+| COBRE_MIN               | 213.75 | mg/kg  |
+| ZINCO_MIN               | 141.50 | mg/kg  |
+| EXTRATO_ETEREO_MIN      |   3.24 | g/kg   |
+| FERRO_MIN               | 158.33 | g/kg   |
+| FLUOR_MIN               |  12.60 | g/kg   |
+| FOSF_MIN                |   0.77 | g/kg   |
+| IODO_MIN                |   2.43 | mg/kg  |
+| MANGANES_MIN            |  92.50 | mg/kg  |
+| SELENIO_MIN             |   0.76 | mg/kg  |
+| FIBRA_MAX               |   9.48 | g/kg   |
+| UMIDADE_MAX             |  12.83 | g/kg   |
+| MATERIA_MINERAL_MAX     |  10.45 | g/kg   |
+| PROT_BRUTA_MIN          |  19.33 | g/kg   |
+| VITAMINA_A              |   8650 | UI/kg  |
+| VITAMINA_B12            |  58.33 | mcg/kg |
+| VITAMINA_D3             |   1950 | UI/kg  |
+| VITAMINA_E              |  21.33 | mg/kg  |
+| NIACINA_MIN             | 100.42 | mg/kg  |
++-------------------------+--------+--------+

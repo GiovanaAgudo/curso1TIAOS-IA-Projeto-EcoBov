@@ -1,0 +1,7 @@
++-----------------------+-------------+
+| NOME_FANTASIA         | ID_PRODUTOR |
++-----------------------+-------------+
+| Terra Aurora          |           1 |
+| Terra Clara Agrícolas |          38 |
+| Agro Estrela do Oeste |          44 |
++-----------------------+-------------+
